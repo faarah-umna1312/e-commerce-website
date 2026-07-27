@@ -166,3 +166,10 @@ nav .active{
     }
 
 }
+footer{
+    margin-top:60px;
+    background:#1a1a1a;
+    color:#fff;
+    text-align:center;
+    padding:25px;
+}
